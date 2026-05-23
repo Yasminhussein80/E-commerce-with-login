@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E commerce</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="nav">
+        <div class="logo">SHOPIFY</div>
+        <ul class="services">
+            <li>home</li>
+            <li>services</li>
+            <li>blog</li>
+            <li>contact</li>
+        </ul>
+        <div class="cart"> 🛒</div>
+        <div class="account">sign in</div>
+        <div class="user"></div>
+    </div>
+
+    <div class="popup">
+        <div class="modal_box">
+            <span class="close">❌️</span>
+            <div class="form login">
+                <input  class="email" type="email" placeholder="Email" required>
+                <input type="password" placeholder="password" required class="login_pass">
+                <button class="accMakerbtn loginbtn">Log In</button>
+                <p > Dont have an account? <a href="#" class="toSign">Sign Up</a></p>
+                <div class="google_btn"> 
+                <img src="photos/google-icon.png" width="18">
+                continue with Google
+            </div>
+            </div>
+            <div class="form signUp">
+                <input type="text" placeholder="first name" required class="first_name">
+                <input type="text" placeholder="last name" required class="last_name">
+                <input type="text" placeholder="user name" required class="user_name">
+                <input class="email"  type="email" placeholder="Email" required>
+                <input type="password" placeholder="password"required class="sign_pass">
+                <button class="accMakerbtn signupbtn">Sign Up</button>
+                <p > Already have an account? <a href="#" class="toLog">Log In</a></p>
+                <div class="google_btn"> 
+                <img src="photos/google-icon.png" width="18">
+                continue with Google
+            </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="popup2">
+    <div class="user_panel">
+
+        <div class="panel_header">
+            <span class="close_panel">✖</span>
+        </div>
+
+        <div class="user_info">
+            <div class="avatar"></div>
+            <p class="user_email"></p>
+        </div>
+
+        <div class="panel_actions">
+            <button class="logout">Log Out</button>
+            <button class="new_account">Create New Account</button>
+        </div>
+
+    </div>
+</div>
+
+    <ul class="switch">
+        <li class="active" data-category="all">All Collection</li>
+        <li data-category="makeup">makeup</li>
+        <li data-category="perfumes">perfums</li>
+        <li data-category="clothes">clothes</li>
+    </ul>
+    <div class="gallery"></div>
+
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,327 @@
+* {
+    box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+.nav{
+    display: flex;
+    align-items: center;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px,
+    rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+    z-index: 1000;
+    cursor: pointer;
+    position: sticky;
+    top: 0;
+    background-color: white;
+}
+.nav >*{
+    margin: 20px;
+}
+.logo{
+    font-weight: bold;
+}
+ul{
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    flex: 1;
+}
+ul li{
+    margin: 0 15px;
+}
+.cart{
+    font-size: 25px;
+    position: relative;
+}
+.cart::after{
+    content: attr(data-count);
+    position: absolute;
+    top: -5px;
+    left: -10px;
+    font-size: 0.6rem;
+    color: #fff;
+    background: linear-gradient(to right, #b927fc 0%, #2c64fc 100%);
+    padding: 2px 8px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+}
+.account{
+    border-radius: 5px;
+    padding: 5px;
+    background: linear-gradient(to right, blue , rgb(157, 0, 255));
+    color: white;
+}
+.account:hover{
+    opacity: .8;
+}
+.user{
+    width: 50px;
+    height: 50px;
+    background-color: #795548;
+    border-radius: 50%;
+    color: white;
+    font-weight: bold;
+    display: none;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.popup{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, .4);
+    z-index: 2000;
+    /* display: flex; */
+    justify-content: center;
+    align-items: center;
+    display: none;
+}
+.modal_box{
+    width: 380px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    position: relative;
+    text-align: center;
+}
+.signUp{
+    display: none;
+}
+.modal_box .form input {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+}
+.modal_box .form button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+a{
+    text-decoration: none;
+}
+.google_btn{
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: white;
+    color: #444;
+    font-weight: 500;
+    cursor: pointer;
+
+}
+.google_btn:hover{
+    background-color: #dedcdc;
+}
+.popup .close{
+    position: absolute;
+    top: 0px;
+    right: 5px;
+    font-size: 22px;
+    cursor: pointer;
+}
+input:focus{
+    outline: none;
+}
+
+.popup2{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, .4);
+    z-index: 2000;
+    display: none;
+}
+
+.user_panel{
+    position: fixed;
+    top: 0;
+    right: -300px;
+    left: auto; 
+    width: 300px;
+    height: 100%;
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 5px 0 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.user_panel.active{
+    right: 0;
+}
+.panel_header{
+    display: flex;
+    justify-content: flex-end;
+}
+
+.close_panel{
+    cursor: pointer;
+    font-size: 20px;
+}
+.close_panel:hover{
+    color: #930606;
+}
+
+.user_info{
+    text-align: center;
+    margin-top: 30px;
+}
+
+.avatar{
+    width: 70px;
+    height: 70px;
+    background-color: #795548;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0 auto 10px;
+}
+
+.user_email{
+    font-size: 14px;
+    color: #555;
+}
+
+.panel_actions{
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: auto;
+}
+.panel_actions button{
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.logout{
+    background: #ff4d4d;
+    color: white;
+}
+.logout:hover{
+    background: #930606;
+}
+.new_account{
+    background: #eee;
+}
+.new_account:hover{
+    background: #c3bebe;
+}
+.switch {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    list-style: none;
+    padding: 15px 20px;
+    margin: 20px auto;
+    background: #fff;
+    width: fit-content;
+    border-radius: 50px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.switch li {
+    padding: 8px 16px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    color: #555;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.switch li:hover {
+    background: #f2f2f2;
+}
+
+.switch li.active {
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+    color: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 30px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: contain;
+    border-radius: 10px;
+    
+    border-radius: 10px;
+
+}
+
+.card h3 {
+    font-size: 16px;
+    margin: 10px 0 5px;
+    color: #333;
+}
+
+.card p {
+    color: #777;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.card button {
+    padding: 8px 12px;
+    border: none;
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card button:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+}

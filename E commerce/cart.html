@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+    <div class="cart_page_wrapper">
+    <h1>Cart 🛒</h1>
+    <div class="cart_container">
+        </div>
+
+    <div class="cart_footer">
+        <div class="total_section">
+            <span>Total</span>
+            <h2 id="grand_total">EGP 0.00</h2>
+        </div>
+        <button class="checkout_btn">Checkout</button>
+    </div>
+</div>
+
+    <div class="checkout_modal">
+    <div class="checkout_box">
+        <span class="close_checkout">✖</span>
+
+        <h2>Checkout</h2>
+
+        <input type="text" placeholder="Full Name" class="checkout_name">
+        <input type="text" placeholder="Address" class="checkout_address">
+        <input type="text" placeholder="Phone Number" class="checkout_phone">
+
+        <h3 id="final_total">Total: $0</h3>
+
+        <button class="confirm_order">Confirm Order</button>
+    </div>
+</div>
+    <script src="cart.js"></script>
+</body>
+</html>
